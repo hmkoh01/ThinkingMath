@@ -1,0 +1,61 @@
+=== Question 5 ===
+Question: As shown in the diagram, the sum of the area of triangle AED and the area of quadrilateral OJEA is x, AD=20, AO=3, DE=12, OJ=4, OJEA is a rectangle. Find the value of x.
+A: 16
+B: 60
+C: 70
+D: 140
+Reference Answer: <think>
+According to the problem, we first define the area relationship of the geometric figures. Based on the conditions, the area of rectangle OJEA relates to the area of triangle AED as follows: Area(OJEA) = -Area(△AED) + x.
+
+Next, we introduce known geometric parameters. The length of AO is 3, and the length of DE is 12. Since OJEA is a rectangle, we can conclude that AE equals DE, thus AE = 12. Additionally, due to the properties of rectangles, the length of EA is equal to AO, which means EA = 3.
+
+Now, we can calculate the area of triangle AED using the formula for the area of a triangle: Area(△AED) = AE × EA × sin(∠DAE) / 2. Substituting the known values of AE and EA into the formula yields Area(△AED) = 18.
+
+Finally, using the area relationship of the geometric figures, we substitute the known Area(△AED) to find Area(OJEA) = 189. Thus, the problem is solved.
+</think>
+<answer>
+\boxed{D}
+</answer>
+
+=== Question 6 ===
+Question: As shown in the diagram, AB=26, AE=24, BC=17, DE=13, the quadrilateral ACDB is a rectangle. Find the perimeter of ACDB.
+A: 100
+B: 90
+C: 80
+D: 60
+Reference Answer: <think>
+According to the problem, we know that AB=26, DE=13, BC=17, and that ACDB is a rectangle. By the properties of parallelograms, we know that opposite sides are equal, so AB=CD. Therefore, we can conclude that CD=26.
+
+Similarly, since ACDB is a rectangle, we have AD=BC. Thus, we can find that AD=17.
+
+Next, we can use the perimeter formula to calculate the perimeter of rectangle ACDB. The perimeter formula states that the perimeter equals the sum of the lengths of the two sides. Hence, we can express it as Perimeter(ACDB) = AD + BC + CD + AB.
+
+Substituting the known values, we have Perimeter(ACDB) = 17 + 17 + 26 + 26 = 80.
+
+In conclusion, we find that the perimeter of rectangle ACDB is 80.
+</think>
+<answer>
+\boxed{C}
+</answer>
+
+=== Question 7 ===
+Question: As shown in the diagram, the sum of the perimeter of the shape ABD and the perimeter of the circle O is x, the perimeter of the circle O is 18*pi, the center of ⊙O is O, the diameter of circle O is AB, the diameter of ⊙O is BD. Find the value of x.
+A: 9π
+B: 18π
+C: 27π
+D: 36π
+Reference Answer: <think>
+First, based on the problem statement, we know that the perimeter of circle O is 18π. The diameter of circle O is also the diameter of rectangle ABD, which means the diameter of ABD is equal to the diameter of circle O. From the properties of circles, we know that the diameter of a circle is twice the radius, leading to the equation Diameter(⊙O) = 2 × Radius(⊙O).
+
+Given that the circumference of the circle is 18π, we can use the formula for circumference, Perimeter(⊙O) = 2 × π × Radius(⊙O). By substituting the known conditions, we find that the radius of circle O is 9.
+
+Next, since the diameter of circle O is equal to the diameter of rectangle ABD, we can conclude that the diameter of ABD is also 18. Using the relationship between diameter and radius, we find that the radius of rectangle ABD is 9.
+
+Then, we apply the formula for the perimeter of a quadrilateral, Perimeter(ABD) = AB + BD + DA + Perimeter(⊙O). By substituting the known conditions, we find that the perimeter of quadrilateral ABD is 36.
+
+Finally, we compare the known conditions with the derived equations and conclude that Perimeter(ABD) = -Perimeter(⊙O) + 54π.
+</think>
+<answer>
+\boxed{C}
+</answer>
+

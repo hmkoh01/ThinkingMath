@@ -1,0 +1,89 @@
+=== Question 8 ===
+Question: In the diagram provided, we have 20 isosceles triangles, each with a base of 12, and the height from the base to the opposite side is 15. What is the total length of line segment BN combined with the length of line segment MO?
+A: 12
+B: 15
+C: 20
+D: 30
+Reference Answer: <think>
+According to the problem, we first know that the height of triangle ABC is 15, and the length of base BC is 12. Since triangle ABC is an isosceles triangle, the base angles are equal. Using the sine rule, we can derive the relationship between BA and BC:
+
+BA × sin(∠CAB) = BC × sin(∠BCA)
+
+Similarly, using the sine rule, we can establish another relationship between BA and BC:
+
+BA × sin(∠ABC) = CA × sin(∠BCA)
+
+Based on the properties of triangles, we know that the sum of the interior angles is 180°, allowing us to derive:
+
+∠ABC = -∠BCA - ∠CAB + 180°
+
+By combining the known conditions, we can calculate the value of ∠BCA to be 60°. Next, we substitute this value into the sine rule equations to find the specific expressions for BA and CA:
+
+BA = 6√3, CA = 3√3
+
+Next, we apply the cosine rule to establish another relationship between BA, CA, and CB:
+
+BA² = 2 × BA × CA × cos(∠BCA) + BC² - CA²
+
+Through the calculation with the known conditions, we finally arrive at the value of BN:
+
+BN = 3√3
+
+Additionally, we know that MO is equal to BN, leading us to conclude:
+
+MO = 3√3
+
+Finally, we compare the values of BN and MO:
+
+BN = -MO + 6√3
+
+Thus, we have completed the entire problem-solving process.
+</think>
+<answer>
+\boxed{D}
+</answer>
+
+=== Question 9 ===
+Question: In the provided diagram, EF measures 11, GF is x, RT equals 15, SR is 20, ST measures 10, ∠EFG is 110°, ∠GEF is 27°, ∠RTS is 110°, ∠SRT is 27°, and ∠TSR is 43°. The triangles SRT and GEF are mirror similar. Determine the length of line segment GF.
+A: 7.5
+B: 11.25
+C: 20.7
+D: 40.7
+Reference Answer: <think>
+According to the problem, we have EF=11, RT=15, and triangles SRT and GEF are mirror similar triangles. Using the property of similar triangles, we know that the ratios of the corresponding sides are equal. From the known conditions, we can derive the relationship between EF and RT:
+
+\[
+EF \times \text{Ratio}(△SRT,△GEF) = RT
+\]
+
+Substituting the known values of EF and RT, we can find the ratio:
+
+\[
+\text{Ratio}(△SRT,△GEF) = \frac{RT}{EF} = \frac{15}{11}
+\]
+
+Next, using the property of similar triangles again, we analyze the relationship between GF and ST:
+
+\[
+GF \times \text{Ratio}(△SRT,△GEF) = ST
+\]
+
+Substituting the known values of ST and the ratio, we solve for GF:
+
+\[
+GF = \frac{ST}{\text{Ratio}(△SRT,△GEF)} = \frac{10}{\frac{15}{11}} = \frac{10 \times 11}{15} = \frac{110}{15} = \frac{22}{3}
+\]
+
+Thus, we find the value of GF to be \(\frac{22}{3}\), completing the solution process.
+</think>
+<answer>
+\boxed{A}
+</answer>
+
+=== Question 10 ===
+Question: As shown in the diagram, the total area of the net of the square ABCP is 25, the area of the square base EFGH is 16, ABCD is a square, EFGH is a square, ABCD is opposite to EFGH, ABCD is the base of the square ABCP. Find the area of ABCD.
+A: 36
+B: 49
+C: 64
+D: 81
+

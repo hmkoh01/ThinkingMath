@@ -1,0 +1,151 @@
+[
+  {
+    "question": "In the diagram, ∠CBA measures 40°, with AB being parallel to CD and CB parallel to DE. What is the measure of ∠CDE?",
+    "options": [
+      "A) 40°",
+      "B) 140°",
+      "C) 160°",
+      "D) 60°"
+    ],
+    "answer": "B",
+    "raw": "Question: In the diagram, ∠CBA measures 40°, with AB being parallel to CD and CB parallel to DE. What is the measure of ∠CDE?\nA: 40°\nB: 140°\nC: 160°\nD: 60°\nReference Answer: <think>\nTo solve this problem, we first note that AB is parallel to CD and ∠CBA=40°. By the properties of parallel lines, we can conclude that ∠BCD=∠CBA, thus ∠BCD is also 40°. Next, since CB is parallel to DE, we can use the property of same-side interior angles, which gives us the relationship ∠BCD + ∠CDE = 180°. Substituting ∠BCD=40° into this relationship, we find that ∠CDE=140°.\n</think>\n<answer>\n\\boxed{B}\n</answer>",
+    "unit": "Angle & Position",
+    "number": 1,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q01.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: finding unknown angles using properties of parallel lines, transversals, and corresponding/alternate/co-interior angles. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "Reference Answer:",
+    "options": [
+      "B) 110°",
+      "C) 125°",
+      "D) 135°"
+    ],
+    "answer": "A",
+    "raw": "B: 110°\nC: 125°\nD: 135°\nReference Answer: <think>\nNow, according to the problem, we know that ∠BAC=110°. Using the adjacent supplementary angle theorem, we have ∠BAC=-∠CBD+180°. By substituting the known value of ∠BAC into this equation, we can find the value of ∠CBD. Ultimately, we calculate that ∠CBD=70°.\n</think>\n<answer>\n\\boxed{A}\n</answer>",
+    "unit": "Angle & Position",
+    "number": 2,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q02.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: angles on a straight line sum to 180 degrees, angles at a point sum to 360 degrees, vertically opposite angles are equal. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "In the provided diagram, ∠ABO measures 50° and ∠CAB measures 70°. Determine the value of ∠OCA.",
+    "options": [
+      "A) 50°",
+      "B) 70°",
+      "C) 100°",
+      "D) 120°"
+    ],
+    "answer": "A",
+    "raw": "Question: In the provided diagram, ∠ABO measures 50° and ∠CAB measures 70°. Determine the value of ∠OCA.\nA: 50°\nB: 70°\nC: 100°\nD: 120°\nReference Answer: <think>\nTo solve this problem, we first clarify the known angles. We know that ∠ABO=50°, ∠CAB=70°, and we denote ∠OCA as x. According to the properties of the triangle, we can derive an equation regarding the sum of the interior angles.\n\nBy the properties of the triangle, we have:\n∠ABO + ∠BOA + ∠CAB = 180°\n\nSubstituting the known angles into the equation, we can calculate the value of ∠BOA:\n∠BOA = 180° - ∠ABO - ∠CAB = 180° - 50° - 70° = 60°\n\nNext, using the theorem of adjacent supplementary angles, we know the relationship between ∠BOA and ∠COB:\n∠BOA + ∠COB = 180°\n\nSubstituting the known value of ∠BOA, we find:\n∠COB = 180° - ∠BOA = 180° - 60° = 120°\n\nNow, we can use the property of the sum of the angles in a triangle to find the value of ∠OCA:\n∠CAB + ∠COB + ∠OCA = 180°\n\nSubstituting the known angles into the equation, we can solve for ∠OCA:\n∠OCA = 180° - ∠CAB - ∠COB = 180° - 70° - 120° = 50°\n\nIn the end, we conclude that ∠OCA=50°, completing the solution process.\n</think>\n<answer>\n\\boxed{A}\n</answer>",
+    "unit": "Angle & Position",
+    "number": 3,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q03.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: interior and exterior angles of triangles, angle sum of a triangle is 180 degrees. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "In the diagram provided, ∠ADC measures 100°, ∠BAD is 110°, and ∠CBA and ∠DCB are equal. Determine the value of ∠BAD.",
+    "options": [
+      "A) 110",
+      "B) 80",
+      "C) 50",
+      "D) 40"
+    ],
+    "answer": "C",
+    "raw": "Question: In the diagram provided, ∠ADC measures 100°, ∠BAD is 110°, and ∠CBA and ∠DCB are equal. Determine the value of ∠BAD.\nA: 110\nB: 80\nC: 50\nD: 40\nReference Answer: <think>\nAccording to the problem, we know that ∠ADC=100°, ∠BAD=110°, and ∠CBA=∠DCB. Based on the properties of quadrilaterals, the sum of the interior angles is 360°. Thus, we can derive the equation: ∠ADC = -∠BAD - ∠CBA - ∠DCB + 360°. By substituting the known values into this equation, we can calculate the value of ∠BAD. Ultimately, we find that ∠BAD=70°.\n</think>\n<answer>\n\\boxed{C}\n</answer>",
+    "unit": "Angle & Position",
+    "number": 4,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q04.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: angles in quadrilaterals and polygons, sum of interior angles formula (n-2)×180. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "As shown in the diagram, the sum of the area of triangle AED and the area of quadrilateral OJEA is x, AD=20, AO=3, DE=12, OJ=4, OJEA is a rectangle. Find the value of x.",
+    "options": [
+      "A) 16",
+      "B) 60",
+      "C) 70",
+      "D) 140"
+    ],
+    "answer": "D",
+    "raw": "Question: As shown in the diagram, the sum of the area of triangle AED and the area of quadrilateral OJEA is x, AD=20, AO=3, DE=12, OJ=4, OJEA is a rectangle. Find the value of x.\nA: 16\nB: 60\nC: 70\nD: 140\nReference Answer: <think>\nAccording to the problem, we first define the area relationship of the geometric figures. Based on the conditions, the area of rectangle OJEA relates to the area of triangle AED as follows: Area(OJEA) = -Area(△AED) + x.\n\nNext, we introduce known geometric parameters. The length of AO is 3, and the length of DE is 12. Since OJEA is a rectangle, we can conclude that AE equals DE, thus AE = 12. Additionally, due to the properties of rectangles, the length of EA is equal to AO, which means EA = 3.\n\nNow, we can calculate the area of triangle AED using the formula for the area of a triangle: Area(△AED) = AE × EA × sin(∠DAE) / 2. Substituting the known values of AE and EA into the formula yields Area(△AED) = 18.\n\nFinally, using the area relationship of the geometric figures, we substitute the known Area(△AED) to find Area(OJEA) = 189. Thus, the problem is solved.\n</think>\n<answer>\n\\boxed{D}\n</answer>",
+    "unit": "Perimeter & Area",
+    "number": 5,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q05.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: calculating the area of composite shapes made of rectangles and triangles, with labeled dimensions in centimetres. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "As shown in the diagram, AB=26, AE=24, BC=17, DE=13, the quadrilateral ACDB is a rectangle. Find the perimeter of ACDB.",
+    "options": [
+      "A) 100",
+      "B) 90",
+      "C) 80",
+      "D) 60"
+    ],
+    "answer": "C",
+    "raw": "Question: As shown in the diagram, AB=26, AE=24, BC=17, DE=13, the quadrilateral ACDB is a rectangle. Find the perimeter of ACDB.\nA: 100\nB: 90\nC: 80\nD: 60\nReference Answer: <think>\nAccording to the problem, we know that AB=26, DE=13, BC=17, and that ACDB is a rectangle. By the properties of parallelograms, we know that opposite sides are equal, so AB=CD. Therefore, we can conclude that CD=26.\n\nSimilarly, since ACDB is a rectangle, we have AD=BC. Thus, we can find that AD=17.\n\nNext, we can use the perimeter formula to calculate the perimeter of rectangle ACDB. The perimeter formula states that the perimeter equals the sum of the lengths of the two sides. Hence, we can express it as Perimeter(ACDB) = AD + BC + CD + AB.\n\nSubstituting the known values, we have Perimeter(ACDB) = 17 + 17 + 26 + 26 = 80.\n\nIn conclusion, we find that the perimeter of rectangle ACDB is 80.\n</think>\n<answer>\n\\boxed{C}\n</answer>",
+    "unit": "Perimeter & Area",
+    "number": 6,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q06.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: perimeter of composite rectilinear shapes including missing side lengths, units in metres or centimetres. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "As shown in the diagram, the sum of the perimeter of the shape ABD and the perimeter of the circle O is x, the perimeter of the circle O is 18*pi, the center of ⊙O is O, the diameter of circle O is AB, the diameter of ⊙O is BD. Find the value of x.",
+    "options": [
+      "A) 9π",
+      "B) 18π",
+      "C) 27π",
+      "D) 36π"
+    ],
+    "answer": "C",
+    "raw": "Question: As shown in the diagram, the sum of the perimeter of the shape ABD and the perimeter of the circle O is x, the perimeter of the circle O is 18*pi, the center of ⊙O is O, the diameter of circle O is AB, the diameter of ⊙O is BD. Find the value of x.\nA: 9π\nB: 18π\nC: 27π\nD: 36π\nReference Answer: <think>\nFirst, based on the problem statement, we know that the perimeter of circle O is 18π. The diameter of circle O is also the diameter of rectangle ABD, which means the diameter of ABD is equal to the diameter of circle O. From the properties of circles, we know that the diameter of a circle is twice the radius, leading to the equation Diameter(⊙O) = 2 × Radius(⊙O).\n\nGiven that the circumference of the circle is 18π, we can use the formula for circumference, Perimeter(⊙O) = 2 × π × Radius(⊙O). By substituting the known conditions, we find that the radius of circle O is 9.\n\nNext, since the diameter of circle O is equal to the diameter of rectangle ABD, we can conclude that the diameter of ABD is also 18. Using the relationship between diameter and radius, we find that the radius of rectangle ABD is 9.\n\nThen, we apply the formula for the perimeter of a quadrilateral, Perimeter(ABD) = AB + BD + DA + Perimeter(⊙O). By substituting the known conditions, we find that the perimeter of quadrilateral ABD is 36.\n\nFinally, we compare the known conditions with the derived equations and conclude that Perimeter(ABD) = -Perimeter(⊙O) + 54π.\n</think>\n<answer>\n\\boxed{C}\n</answer>",
+    "unit": "Perimeter & Area",
+    "number": 7,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q07.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: area and perimeter of circles and semicircles using pi, comparing areas of different shapes with equal perimeters. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "In the diagram provided, we have 20 isosceles triangles, each with a base of 12, and the height from the base to the opposite side is 15. What is the total length of line segment BN combined with the length of line segment MO?",
+    "options": [
+      "A) 12",
+      "B) 15",
+      "C) 20",
+      "D) 30"
+    ],
+    "answer": "D",
+    "raw": "Question: In the diagram provided, we have 20 isosceles triangles, each with a base of 12, and the height from the base to the opposite side is 15. What is the total length of line segment BN combined with the length of line segment MO?\nA: 12\nB: 15\nC: 20\nD: 30\nReference Answer: <think>\nAccording to the problem, we first know that the height of triangle ABC is 15, and the length of base BC is 12. Since triangle ABC is an isosceles triangle, the base angles are equal. Using the sine rule, we can derive the relationship between BA and BC:\n\nBA × sin(∠CAB) = BC × sin(∠BCA)\n\nSimilarly, using the sine rule, we can establish another relationship between BA and BC:\n\nBA × sin(∠ABC) = CA × sin(∠BCA)\n\nBased on the properties of triangles, we know that the sum of the interior angles is 180°, allowing us to derive:\n\n∠ABC = -∠BCA - ∠CAB + 180°\n\nBy combining the known conditions, we can calculate the value of ∠BCA to be 60°. Next, we substitute this value into the sine rule equations to find the specific expressions for BA and CA:\n\nBA = 6√3, CA = 3√3\n\nNext, we apply the cosine rule to establish another relationship between BA, CA, and CB:\n\nBA² = 2 × BA × CA × cos(∠BCA) + BC² - CA²\n\nThrough the calculation with the known conditions, we finally arrive at the value of BN:\n\nBN = 3√3\n\nAdditionally, we know that MO is equal to BN, leading us to conclude:\n\nMO = 3√3\n\nFinally, we compare the values of BN and MO:\n\nBN = -MO + 6√3\n\nThus, we have completed the entire problem-solving process.\n</think>\n<answer>\n\\boxed{D}\n</answer>",
+    "unit": "2D & 3D Shapes",
+    "number": 8,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q08.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: identifying and counting faces, edges and vertices of 3D shapes including prisms and pyramids. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "In the provided diagram, EF measures 11, GF is x, RT equals 15, SR is 20, ST measures 10, ∠EFG is 110°, ∠GEF is 27°, ∠RTS is 110°, ∠SRT is 27°, and ∠TSR is 43°. The triangles SRT and GEF are mirror similar. Determine the length of line segment GF.",
+    "options": [
+      "A) 7.5",
+      "B) 11.25",
+      "C) 20.7",
+      "D) 40.7"
+    ],
+    "answer": "A",
+    "raw": "Question: In the provided diagram, EF measures 11, GF is x, RT equals 15, SR is 20, ST measures 10, ∠EFG is 110°, ∠GEF is 27°, ∠RTS is 110°, ∠SRT is 27°, and ∠TSR is 43°. The triangles SRT and GEF are mirror similar. Determine the length of line segment GF.\nA: 7.5\nB: 11.25\nC: 20.7\nD: 40.7\nReference Answer: <think>\nAccording to the problem, we have EF=11, RT=15, and triangles SRT and GEF are mirror similar triangles. Using the property of similar triangles, we know that the ratios of the corresponding sides are equal. From the known conditions, we can derive the relationship between EF and RT:\n\n\\[\nEF \\times \\text{Ratio}(△SRT,△GEF) = RT\n\\]\n\nSubstituting the known values of EF and RT, we can find the ratio:\n\n\\[\n\\text{Ratio}(△SRT,△GEF) = \\frac{RT}{EF} = \\frac{15}{11}\n\\]\n\nNext, using the property of similar triangles again, we analyze the relationship between GF and ST:\n\n\\[\nGF \\times \\text{Ratio}(△SRT,△GEF) = ST\n\\]\n\nSubstituting the known values of ST and the ratio, we solve for GF:\n\n\\[\nGF = \\frac{ST}{\\text{Ratio}(△SRT,△GEF)} = \\frac{10}{\\frac{15}{11}} = \\frac{10 \\times 11}{15} = \\frac{110}{15} = \\frac{22}{3}\n\\]\n\nThus, we find the value of GF to be \\(\\frac{22}{3}\\), completing the solution process.\n</think>\n<answer>\n\\boxed{A}\n</answer>",
+    "unit": "2D & 3D Shapes",
+    "number": 9,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q09.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: properties of similar triangles and congruent shapes, scale factors and corresponding sides. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  },
+  {
+    "question": "As shown in the diagram, the total area of the net of the square ABCP is 25, the area of the square base EFGH is 16, ABCD is a square, EFGH is a square, ABCD is opposite to EFGH, ABCD is the base of the square ABCP. Find the area of ABCD.",
+    "options": [
+      "A) 36",
+      "B) 49",
+      "C) 64",
+      "D) 81"
+    ],
+    "answer": "",
+    "raw": "Question: As shown in the diagram, the total area of the net of the square ABCP is 25, the area of the square base EFGH is 16, ABCD is a square, EFGH is a square, ABCD is opposite to EFGH, ABCD is the base of the square ABCP. Find the area of ABCD.\nA: 36\nB: 49\nC: 64\nD: 81",
+    "unit": "2D & 3D Shapes",
+    "number": 10,
+    "image": "C:\\Users\\koh\\Desktop\\호주인턴\\개인 자료\\geometry_question_generator\\output\\images\\q10.png",
+    "prompt": "Draw a diagram, create a question and answer based on the given knowledge point. Knowledge point: nets of 3D shapes (cube, rectangular prism, triangular prism, square pyramid), surface area from nets. The question should be multiple choice with 5 options (A to E), suitable for Year 7 selective school entry exam level in Australia."
+  }
+]

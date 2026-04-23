@@ -1,0 +1,70 @@
+=== Question 1 ===
+Question: In the diagram, ∠CBA measures 40°, with AB being parallel to CD and CB parallel to DE. What is the measure of ∠CDE?
+A: 40°
+B: 140°
+C: 160°
+D: 60°
+Reference Answer: <think>
+To solve this problem, we first note that AB is parallel to CD and ∠CBA=40°. By the properties of parallel lines, we can conclude that ∠BCD=∠CBA, thus ∠BCD is also 40°. Next, since CB is parallel to DE, we can use the property of same-side interior angles, which gives us the relationship ∠BCD + ∠CDE = 180°. Substituting ∠BCD=40° into this relationship, we find that ∠CDE=140°.
+</think>
+<answer>
+\boxed{B}
+</answer>
+
+=== Question 2 ===
+B: 110°
+C: 125°
+D: 135°
+Reference Answer: <think>
+Now, according to the problem, we know that ∠BAC=110°. Using the adjacent supplementary angle theorem, we have ∠BAC=-∠CBD+180°. By substituting the known value of ∠BAC into this equation, we can find the value of ∠CBD. Ultimately, we calculate that ∠CBD=70°.
+</think>
+<answer>
+\boxed{A}
+</answer>
+
+=== Question 3 ===
+Question: In the provided diagram, ∠ABO measures 50° and ∠CAB measures 70°. Determine the value of ∠OCA.
+A: 50°
+B: 70°
+C: 100°
+D: 120°
+Reference Answer: <think>
+To solve this problem, we first clarify the known angles. We know that ∠ABO=50°, ∠CAB=70°, and we denote ∠OCA as x. According to the properties of the triangle, we can derive an equation regarding the sum of the interior angles.
+
+By the properties of the triangle, we have:
+∠ABO + ∠BOA + ∠CAB = 180°
+
+Substituting the known angles into the equation, we can calculate the value of ∠BOA:
+∠BOA = 180° - ∠ABO - ∠CAB = 180° - 50° - 70° = 60°
+
+Next, using the theorem of adjacent supplementary angles, we know the relationship between ∠BOA and ∠COB:
+∠BOA + ∠COB = 180°
+
+Substituting the known value of ∠BOA, we find:
+∠COB = 180° - ∠BOA = 180° - 60° = 120°
+
+Now, we can use the property of the sum of the angles in a triangle to find the value of ∠OCA:
+∠CAB + ∠COB + ∠OCA = 180°
+
+Substituting the known angles into the equation, we can solve for ∠OCA:
+∠OCA = 180° - ∠CAB - ∠COB = 180° - 70° - 120° = 50°
+
+In the end, we conclude that ∠OCA=50°, completing the solution process.
+</think>
+<answer>
+\boxed{A}
+</answer>
+
+=== Question 4 ===
+Question: In the diagram provided, ∠ADC measures 100°, ∠BAD is 110°, and ∠CBA and ∠DCB are equal. Determine the value of ∠BAD.
+A: 110
+B: 80
+C: 50
+D: 40
+Reference Answer: <think>
+According to the problem, we know that ∠ADC=100°, ∠BAD=110°, and ∠CBA=∠DCB. Based on the properties of quadrilaterals, the sum of the interior angles is 360°. Thus, we can derive the equation: ∠ADC = -∠BAD - ∠CBA - ∠DCB + 360°. By substituting the known values into this equation, we can calculate the value of ∠BAD. Ultimately, we find that ∠BAD=70°.
+</think>
+<answer>
+\boxed{C}
+</answer>
+
